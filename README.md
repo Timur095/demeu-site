@@ -15,6 +15,7 @@ Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js + React Three Fiber, 
 1. В @BotFather выпустите новый токен для бота.
 2. На хостинге задайте `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `NEXT_PUBLIC_WEB3FORMS_KEY`, `NEXT_PUBLIC_SITE_URL`.
 3. Отправьте тестовую заявку и убедитесь, что она пришла и в Telegram, и на почту.
+4. На Vercel после подключения домена запустите сборку еще раз (Redeploy): до этого `robots.txt` закрывает сайт от поисковиков.
 
 ## Где что менять
 | Что | Файл |
